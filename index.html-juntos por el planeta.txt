@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Unidos por el fútbol, unidos por el planeta</title>
+
+  <!-- Tipografía clara y entendible -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root{
+      --verde:#00C853;
+      --azul:#0288D1;
+      --fondo:#F0F8F7;
+      --texto:#1B1B1B;
+      --card:#FFFFFF;
+      --border:#D0E0E0;
+      --radius:14px;
+      --shadow:0 6px 16px rgba(0,0,0,.15);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, sans-serif;
+      background: var(--fondo);
+      color: var(--texto);
+      line-height:1.55;
+    }
+    header{
+      background: linear-gradient(135deg, var(--verde), var(--azul));
+      color:#fff;
+      padding:40px 20px;
+      text-align:center;
+    }
+    header h1{
+      font-family: Montserrat, Inter, sans-serif;
+      font-size: clamp(28px, 5vw, 48px);
+      margin:0 0 12px;
+    }
+    header p{max-width:700px; margin:0 auto; font-size:18px}
+    nav{
+      background:#fff;
+      border-bottom:1px solid var(--border);
+      padding:10px 20px;
+      display:flex; justify-content:center; gap:20px;
+    }
+    nav a{color:var(--azul); font-weight:600; text-decoration:none}
+    nav a:hover{color:var(--verde)}
+    section{max-width:1100px; margin:30px auto; padding:0 20px}
+    .section-title{
+      font-family: Montserrat, Inter, sans-serif;
+      font-size: clamp(22px, 3.6vw, 32px);
+      color: var(--azul);
+      margin-bottom:8px;
+    }
+    .section-sub{color:#444; margin-top:0}
+    .grid{display:grid; grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); gap:16px}
+    .card{
+      background: var(--card);
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      padding:18px;
+      box-shadow: var(--shadow);
+    }
+    .card h3{margin:0 0 6px; color:var(--verde)}
+    .btn{
+      display:inline-block;
+      padding:12px 18px;
+      border-radius: var(--radius);
+      font-weight:700;
+      text-decoration:none;
+      margin-top:10px;
+      transition:.2s;
+    }
+    .btn-verde{background:var(--verde); color:#fff}
+    .btn-azul{background:var(--azul); color:#fff}
+    .btn:hover{opacity:.9}
+    .widget{
+      background:#fff;
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      padding:14px 16px;
+      box-shadow: var(--shadow);
+      margin-top:20px;
+    }
+    .counter{font-size:28px; font-weight:700; color:var(--azul)}
+    footer{
+      background: linear-gradient(135deg, var(--azul), var(--verde));
+      color:#fff;
+      padding:20px;
+      text-align:center;
+      margin-top:40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Música de fondo sin copyright -->
+  <audio autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio HTML5.
+  </audio>
+
+  <header>
+    <h1>Unidos por el fútbol, unidos por el planeta</h1>
+    <p>
+      Campaña ambiental del Mundial 2026 en Monterrey, NL: reciclaje en zonas turísticas y avenidas principales,
+      actividades de reforestación con beneficios y campañas en redes sociales para concientizar.
+    </p>
+  </header>
+
+  <nav>
+    <a href="#reciclaje">Reciclaje</a>
+    <a href="#reforestacion">Reforestación</a>
+    <a href="#redes">Redes Sociales</a>
+    <a href="#participa">Participa</a>
+  </nav>
+
+  <section id="reciclaje">
+    <h2 class="section-title">Reciclaje en lugares turísticos y avenidas</h2>
+    <p class="section-sub">Instalaremos estaciones de reciclaje en puntos clave de Monterrey para separar plástico, papel, vidrio y orgánicos.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Macroplaza</h3>
+        <p>Contenedores de reciclaje con señalización clara y voluntarios.</p>
+      </div>
+      <div class="card">
+        <h3>Paseo Santa Lucía</h3>
+        <p>Reciclaje con incentivos: canjea puntos por descuentos locales.</p>
+      </div>
+      <div class="card">
+        <h3>Fundidora</h3>
+        <p>Separación avanzada y acopio de orgánicos para compost comunitario.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="reforestacion">
+    <h2 class="section-title">Reforestación con beneficios</h2>
+    <p class="section-sub">Participa en jornadas de reforestación y recibe recompensas como transporte, descuentos o kits eco.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Cómo funciona</h3>
+        <p>Planta un árbol y recibe un código de recompensa.</p>
+      </div>
+      <div class="card">
+        <h3>Beneficios</h3>
+        <p>Transporte, descuentos en negocios locales y acceso a eventos.</p>
+      </div>
+      <div class="card">
+        <h3>Seguimiento</h3>
+        <p>Geolocalización del árbol y recordatorios de mantenimiento.</p>
+      </div>
+    </div>
+    <div class="widget">
+      <div>Árboles plantados:</div>
+      <div id="treesCounter" class="counter">0</div>
+      <a href="#participa" class="btn btn-verde">Unirme</a>
+    </div>
+  </section>
+
+  <section id="redes">
+    <h2 class="section-title">Campañas en redes sociales</h2>
+    <p class="section-sub">Comparte contenidos, retos semanales y usa nuestros hashtags oficiales para concientizar.</p>
+    <div class="card">
+      <h3>Hashtags</h3>
+      <p>#UnidosPorElPlaneta #MonterreyVerde #ReciclaMundial</p>
+      <a href="#" class="btn btn-azul">Compartir</a>
+    </div>
+    <div class="widget">
+      <div>Publicaciones con #UnidosPorElPlaneta:</div>
+      <div id="postsCounter" class="counter">0</div>
+    </div>
+  </section>
+
+  <section id="participa">
+    <h2 class="section-title">Participa</h2>
+    <p class="section-sub">Regístrate para reciclar, plantar y coordinar actividades en tu zona.</p>
+    <form class="card" onsubmit="handleSubmit(event)">
+      <label>Nombre:<br><input type="text" required /></label><br><br>
+      <label>Correo:<br><input type="email" required /></label><br><br>
+      <button type="submit" class="btn btn-verde">Enviar</button>
+    </form>
+    <p id="formMsg"></p>
+  </section>
+
+  <footer>
+    Unidos por el fútbol, unidos por el planeta • Monterrey Verde 2026
+  </footer>
+
+  <script>
+    // Contadores simulados
+    let trees=0, posts=0;
+    setInterval(()=>{trees+=Math.floor(Math.random()*5);document.getElementById('treesCounter').textContent=trees;},4000);
+    setInterval(()=>{posts+=Math.floor(Math.random()*10);document.getElementById('postsCounter').textContent=posts;},3000);
+
+    function handleSubmit(e){
+      e.preventDefault();
+      document.getElementById('formMsg').textContent="¡Gracias por participar! Te contactaremos pronto.";
+    }
+  </script>
+</body>
+</html>
